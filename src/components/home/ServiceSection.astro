@@ -1,0 +1,110 @@
+---
+// Home "Services" section. Desktop: sticky list + one panel per service with
+// two projects. Mobile/tablet: slider with one project per service.
+import { services } from '../../data/services';
+import { getProjectsByCategory } from '../../lib/content';
+import ProjectList from '../cms/ProjectList.astro';
+
+const ORDER = ['one', 'two', 'three', 'four'];
+const withProjects = await Promise.all(
+  services.map(async (s) => ({ ...s, projects: await getProjectsByCategory(s.projectCategory) })),
+);
+---
+
+<section class="service-section">
+  <div class="sticky-container mobile">
+    <div class="sticky-block mobile">
+      <div id="service" class="service-contents-block">
+        <div class="service-items-wrapper">
+          {
+            withProjects.map((s, i) => (
+              <div class:list={['service-item', ORDER[i]]}>
+                <div class="service-item-contents-wrapper">
+                  <div class:list={['service-item-order-block', ORDER[i]]}>
+                    <div class:list={['service-item-order', ORDER[i]]}>{String(i + 1).padStart(2, '0')}</div>
+                  </div>
+                  <div class="service-title-block">
+                    {i === 0 ? <h3 class="service-title">{s.title}</h3> : <h4 class="service-title">{s.title}</h4>}
+                  </div>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+        <div class="container-default">
+          <div class="service-wrapper">
+            <div class="service-contents-wrapper mobile">
+              {
+                withProjects.map((s, i) => (
+                  <div class:list={['service-single-contents-wrapper', { 'display-none': i > 0 }]}>
+                    <div class="service-header-block">
+                      <div class="service-header-left-contents-block">
+                        <div class="service-info-title-block">
+                          <div class="service-title">{s.title}</div>
+                        </div>
+                        <div class="service-summary-block">
+                          <p class="service-summary">{s.summary}</p>
+                        </div>
+                      </div>
+                      <div class="service-features-wrapper">
+                        <ol role="list" class="service-features-list">
+                          {s.features.map((f) => (
+                            <li class="service-features-block">
+                              <p>{f}</p>
+                            </li>
+                          ))}
+                        </ol>
+                      </div>
+                    </div>
+                    <div class="service-projects-wrapper">
+                      <ProjectList projects={s.projects.slice(0, 2)} wrapperClass="is-on-page blurr-transition" />
+                    </div>
+                  </div>
+                ))
+              }
+            </div>
+            <div class="service-contents-wrapper is-mobile">
+              <div data-delay="4000" data-animation="slide" class="service-slider w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true">
+                <div class="service-slider-mask w-slider-mask">
+                  {
+                    withProjects.map((s) => (
+                      <div class="service-slider-slide w-slide">
+                        <div class="service-single-contents-wrapper">
+                          <div class="service-header-block">
+                            <div class="service-header-left-contents-block">
+                              <div class="service-info-title-block">
+                                <div class="service-title">{s.title}</div>
+                              </div>
+                              <div class="service-summary-block">
+                                <p class="service-summary">{s.summary}</p>
+                              </div>
+                            </div>
+                            <div class="service-features-wrapper">
+                              <ol role="list" class="service-features-list">
+                                {s.features.map((f) => (
+                                  <li class="service-features-block">
+                                    <p>{f}</p>
+                                  </li>
+                                ))}
+                              </ol>
+                            </div>
+                          </div>
+                          <div class="service-projects-wrapper">
+                            <ProjectList projects={s.projects.slice(0, 1)} listClass="column-one" />
+                          </div>
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+                <div class="slider-arrow left w-slider-arrow-left"><img src="/images/left-arrow.svg" loading="lazy" alt="Previous service" class="arrow-ico" /></div>
+                <div class="slider-arrow right w-slider-arrow-right"><img src="/images/right-arrow.svg" loading="lazy" alt="Next service" class="arrow-ico" /></div>
+                <div class="slider-button right w-slider-nav w-round w-num"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

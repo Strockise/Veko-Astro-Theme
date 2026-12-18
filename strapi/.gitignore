@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# build output and caches
+build/
+dist/
+.strapi/
+.cache/
+.strapi-updater.json
+.strapi-cloud.json
+
+# SQLite database (local development data)
+.tmp/
+*.db
+
+# uploads (the seed script recreates the demo media)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# environment variables (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# misc
+*.log
+.DS_Store

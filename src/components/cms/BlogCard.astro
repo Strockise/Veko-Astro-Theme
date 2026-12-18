@@ -1,0 +1,38 @@
+---
+import type { Blog } from '../../lib/types';
+import { formatDate } from '../../lib/content';
+
+interface Props {
+  blog: Blog;
+}
+const { blog } = Astro.props;
+const href = `/blogs/${blog.slug}`;
+---
+
+<div role="listitem" class="blog-card-block w-dyn-item">
+  <div class="card">
+    <a href={href} class="blog-card-image-wrapper w-inline-block" tabindex="-1" aria-hidden="true">
+      <div class="blog-card-image-block"><img src={blog.image.url} loading="lazy" alt="" class="project-card-image one" /><img src={blog.image.url} loading="lazy" alt="" class="project-card-image two" /></div>
+      <div class="blog-card-button-block">
+        <div class="blog-card-button">
+          <p class="blog-card-button-text">View</p>
+        </div>
+      </div>
+    </a>
+    <div class="blog-card-info-wrapper">
+      <div class="blog-info-block">
+        <p class="blog-info-text"><time datetime={blog.publishedDate}>{formatDate(blog.publishedDate)}</time></p>
+        <div class="dot"></div>
+        <p class="blog-info-text">{blog.readTime}</p>
+      </div>
+      <a href={href} class="blog-card-bottom-contents-block w-inline-block">
+        <div class="blog-card-title-block">
+          <p animate="card-title" class="card-title body-text-large">{blog.name}</p>
+        </div>
+        <div class="card-button-wrapper">
+          <div class="card-button-block"><img src="/images/right_arrow.svg" loading="lazy" alt="" class="card-arrow" /><img src="/images/right_arrow.svg" loading="lazy" alt="" class="card-arrow" /></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>

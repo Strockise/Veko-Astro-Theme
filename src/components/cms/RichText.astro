@@ -1,0 +1,57 @@
+---
+// Renders Strapi "Blocks" rich text with the same markup Webflow's rich text
+// element produced, so the existing .w-richtext styles apply unchanged.
+import type { Block, InlineNode, ListNode } from '../../lib/types';
+import Inline from './RichTextInline.astro';
+
+interface Props {
+  blocks: Block[];
+  class?: string;
+}
+const { blocks, class: className } = Astro.props;
+
+const listTag = (l: ListNode) => (l.format === 'ordered' ? 'ol' : 'ul');
+---
+
+<div class:list={[className, 'w-richtext']}>
+  {
+    blocks.map((block) => {
+      switch (block.type) {
+        case 'heading': {
+          const H = `h${block.level}` as const;
+          return <H><Inline nodes={block.children} /></H>;
+        }
+        case 'paragraph':
+          return <p><Inline nodes={block.children} /></p>;
+        case 'quote':
+          return <blockquote><Inline nodes={block.children} /></blockquote>;
+        case 'code':
+          return <pre><code><Inline nodes={block.children} /></code></pre>;
+        case 'image':
+          return (
+            <figure class="w-richtext-align-fullwidth w-richtext-figure-type-image">
+              <div>
+                <img src={block.image.url} alt={block.image.alternativeText ?? ''} loading="lazy" />
+              </div>
+            </figure>
+          );
+        case 'list': {
+          const L = listTag(block);
+          return (
+            <L role="list">
+              {block.children.map((item) =>
+                item.type === 'list-item' ? (
+                  <li><Inline nodes={item.children as InlineNode[]} /></li>
+                ) : (
+                  <li><Astro.self blocks={[item]} /></li>
+                ),
+              )}
+            </L>
+          );
+        }
+        default:
+          return null;
+      }
+    })
+  }
+</div>

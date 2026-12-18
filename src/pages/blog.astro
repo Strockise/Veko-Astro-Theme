@@ -1,0 +1,54 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import BlogCard from '../components/cms/BlogCard.astro';
+import { getBlogs } from '../lib/content';
+
+const blogs = await getBlogs();
+---
+
+<SiteLayout
+  title="Our Blogs"
+  description="Insights on design, branding, motion and web development from the Veko team."
+  pageId="68a6e4b6f2db740f4af38dfd"
+>
+  <Fragment slot="sidebar">
+    
+    <div class="section-contents-block overflow-visible">
+      <div class="header-contents-wrapper">
+        <div element="base" class="blog-section-contents-block center">
+          <div class="section-title-block max-width-435">
+            <h1 stagger="text-blurr" class="display-title">Our Blogs</h1>
+          </div>
+        </div>
+        <div element="secondary" class="footer-section-contents-block">
+          <div class="footer-image-block"><img src="/images/message_icon.webp" loading="lazy" alt="message icon" class="footer-image"></div>
+          <div class="section-title-block max-width-315">
+            <div class="header-title">Lets talk say hello</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Fragment>
+
+  <section class="blog-section">
+    <div class="container-small">
+      <div animate="move-load" class="blog-contents-wrapper">
+        <div class="blog-collection-list-wrapper w-dyn-list">
+          {
+            blogs.length > 0 ? (
+              <div role="list" class="blog-cards-wrapper w-dyn-items">
+                {blogs.map((blog) => (
+                  <BlogCard blog={blog} />
+                ))}
+              </div>
+            ) : (
+              <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+            )
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+</SiteLayout>

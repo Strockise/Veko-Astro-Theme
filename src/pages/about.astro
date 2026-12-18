@@ -1,0 +1,43 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import AboutIntroSection from '../components/about/AboutIntroSection.astro';
+import PurposeSection from '../components/about/PurposeSection.astro';
+import TeamSection from '../components/about/TeamSection.astro';
+import ValuesSection from '../components/about/ValuesSection.astro';
+import FaqSection from '../components/about/FaqSection.astro';
+import TalkHeader from '../components/sections/TalkHeader.astro';
+---
+
+<SiteLayout
+  title="About Us"
+  description="Meet the team behind Veko, our values and how we design brands that build trust and drive results."
+  pageId="68a6e4a631f9e0494b8a3177"
+  blockClass="overflow-visible"
+>
+  <Fragment slot="sidebar">
+    
+    <div class="section-contents-block blurr-transition">
+      <div class="header-contents-wrapper is-about">
+        <div element="base" class="about-header-section-contents-block">
+          <div class="about-header-image-block"><img src="/images/about_us_icon.svg" loading="lazy" alt="hand icon" class="about-header-image"></div>
+          <div class="section-title-block">
+            <div class="header-title">About us</div>
+          </div>
+        </div>
+        <div element="secondary" class="footer-section-contents-block">
+          <div class="footer-image-block"><img src="/images/message_icon.webp" loading="lazy" alt="message icon" class="footer-image"></div>
+          <div class="section-title-block max-width-315">
+            <div class="header-title">Lets talk say hello</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Fragment>
+
+  <AboutIntroSection />
+  <PurposeSection />
+  <TeamSection />
+  <ValuesSection />
+  <FaqSection />
+  <TalkHeader slot="after" />
+</SiteLayout>

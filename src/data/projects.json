@@ -1,0 +1,2164 @@
+[
+  {
+    "name": "Retirio",
+    "slug": "retirio",
+    "order": 1,
+    "image": {
+      "url": "/images/cms/project_image_one.webp",
+      "alternativeText": "Retirio"
+    },
+    "category": "UI/UX Design",
+    "timeline": "6 weeks",
+    "scope": "UX Research",
+    "details": [
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Retirio was rapidly growing but struggling with an outdated website and inconsistent user experience. Their bounce rate was high, and conversion metrics were low. They needed a complete visual and structural refresh to reflect their product’s value."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Our solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We began with a UX audit and strategy session to align business goals with user needs. Then we crafted a scalable design system, redesigned their web presence for clarity and trust, and developed it on Webflow CMS for easy ongoing management."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/images/cms/project_details_image.webp",
+          "alternativeText": ""
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key highlights"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "30% increase in conversions within the first month"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fully responsive Webflow site optimized for SEO"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clean, intuitive dashboard interface for demo walkthrough"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bold visuals aligned with brand identity"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Design process"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Discovery: Stakeholder interviews & competitive analysis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Wireframing: Low-fidelity layout prototypes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Design: UI with scalable components & brand elements"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Launch: QA and post-launch support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"Veko helped us completely rethink how we present our product. The process was smooth, collaborative, and the end result is stunning.\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Aesthe",
+    "slug": "aesthe",
+    "order": 2,
+    "image": {
+      "url": "/images/cms/project_image_two.webp",
+      "alternativeText": "Aesthe"
+    },
+    "category": "UI/UX Design",
+    "timeline": "4 weeks",
+    "scope": "UI Design",
+    "details": [
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Aesthe was rapidly growing but struggling with an outdated website and inconsistent user experience. Their bounce rate was high, and conversion metrics were low. They needed a complete visual and structural refresh to reflect their product’s value."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Our solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We began with a UX audit and strategy session to align business goals with user needs. Then we crafted a scalable design system, redesigned their web presence for clarity and trust, and developed it on Webflow CMS for easy ongoing management."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/images/cms/project_details_image.webp",
+          "alternativeText": ""
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key highlights"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "30% increase in conversions within the first month"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fully responsive Webflow site optimized for SEO"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clean, intuitive dashboard interface for demo walkthrough"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bold visuals aligned with brand identity"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Design process"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Discovery: Stakeholder interviews & competitive analysis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Wireframing: Low-fidelity layout prototypes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Design: UI with scalable components & brand elements"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Launch: QA and post-launch support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"Veko helped us completely rethink how we present our product. The process was smooth, collaborative, and the end result is stunning.\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Homvix",
+    "slug": "homvix",
+    "order": 3,
+    "image": {
+      "url": "/images/cms/project_image_three.webp",
+      "alternativeText": "Homvix"
+    },
+    "category": "Web Development",
+    "timeline": "8 weeks",
+    "scope": "Web Strategy",
+    "details": [
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Homvix was rapidly growing but struggling with an outdated website and inconsistent user experience. Their bounce rate was high, and conversion metrics were low. They needed a complete visual and structural refresh to reflect their product’s value."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Our solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We began with a UX audit and strategy session to align business goals with user needs. Then we crafted a scalable design system, redesigned their web presence for clarity and trust, and developed it on Webflow CMS for easy ongoing management."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/images/cms/project_details_image.webp",
+          "alternativeText": ""
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key highlights"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "30% increase in conversions within the first month"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fully responsive Webflow site optimized for SEO"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clean, intuitive dashboard interface for demo walkthrough"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bold visuals aligned with brand identity"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Design process"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Discovery: Stakeholder interviews & competitive analysis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Wireframing: Low-fidelity layout prototypes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Design: UI with scalable components & brand elements"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Launch: QA and post-launch support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"Veko helped us completely rethink how we present our product. The process was smooth, collaborative, and the end result is stunning.\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zestate",
+    "slug": "zestate",
+    "order": 4,
+    "image": {
+      "url": "/images/cms/project_image_four.webp",
+      "alternativeText": "Zestate"
+    },
+    "category": "Web Development",
+    "timeline": "7 weeks",
+    "scope": "Webflow Development",
+    "details": [
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Zestate was rapidly growing but struggling with an outdated website and inconsistent user experience. Their bounce rate was high, and conversion metrics were low. They needed a complete visual and structural refresh to reflect their product’s value."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Our solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We began with a UX audit and strategy session to align business goals with user needs. Then we crafted a scalable design system, redesigned their web presence for clarity and trust, and developed it on Webflow CMS for easy ongoing management."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/images/cms/project_details_image.webp",
+          "alternativeText": ""
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key highlights"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "30% increase in conversions within the first month"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fully responsive Webflow site optimized for SEO"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clean, intuitive dashboard interface for demo walkthrough"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bold visuals aligned with brand identity"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Design process"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Discovery: Stakeholder interviews & competitive analysis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Wireframing: Low-fidelity layout prototypes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Design: UI with scalable components & brand elements"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Launch: QA and post-launch support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"Veko helped us completely rethink how we present our product. The process was smooth, collaborative, and the end result is stunning.\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Omnidic",
+    "slug": "omnidic",
+    "order": 5,
+    "image": {
+      "url": "/images/cms/project_image_five.webp",
+      "alternativeText": "Omnidic"
+    },
+    "category": "Motion Design",
+    "timeline": "5 weeks",
+    "scope": "SEO Optimization",
+    "details": [
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Omnidic was rapidly growing but struggling with an outdated website and inconsistent user experience. Their bounce rate was high, and conversion metrics were low. They needed a complete visual and structural refresh to reflect their product’s value."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Our solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We began with a UX audit and strategy session to align business goals with user needs. Then we crafted a scalable design system, redesigned their web presence for clarity and trust, and developed it on Webflow CMS for easy ongoing management."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/images/cms/project_details_image.webp",
+          "alternativeText": ""
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key highlights"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "30% increase in conversions within the first month"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fully responsive Webflow site optimized for SEO"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clean, intuitive dashboard interface for demo walkthrough"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bold visuals aligned with brand identity"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Design process"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Discovery: Stakeholder interviews & competitive analysis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Wireframing: Low-fidelity layout prototypes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Design: UI with scalable components & brand elements"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Launch: QA and post-launch support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"Veko helped us completely rethink how we present our product. The process was smooth, collaborative, and the end result is stunning.\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rystro",
+    "slug": "rystro",
+    "order": 6,
+    "image": {
+      "url": "/images/cms/project_image_six.webp",
+      "alternativeText": "Rystro"
+    },
+    "category": "Motion Design",
+    "timeline": "6 weeks",
+    "scope": "Design System",
+    "details": [
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Rystro was rapidly growing but struggling with an outdated website and inconsistent user experience. Their bounce rate was high, and conversion metrics were low. They needed a complete visual and structural refresh to reflect their product’s value."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Our solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We began with a UX audit and strategy session to align business goals with user needs. Then we crafted a scalable design system, redesigned their web presence for clarity and trust, and developed it on Webflow CMS for easy ongoing management."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/images/cms/project_details_image.webp",
+          "alternativeText": ""
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key highlights"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "30% increase in conversions within the first month"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fully responsive Webflow site optimized for SEO"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clean, intuitive dashboard interface for demo walkthrough"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bold visuals aligned with brand identity"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Design process"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Discovery: Stakeholder interviews & competitive analysis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Wireframing: Low-fidelity layout prototypes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Design: UI with scalable components & brand elements"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Launch: QA and post-launch support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"Veko helped us completely rethink how we present our product. The process was smooth, collaborative, and the end result is stunning.\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hulax",
+    "slug": "hulax",
+    "order": 7,
+    "image": {
+      "url": "/images/cms/project_image_seven.webp",
+      "alternativeText": "Hulax"
+    },
+    "category": "Logo & Branding",
+    "timeline": "6 weeks",
+    "scope": "Design System",
+    "details": [
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Hulax was rapidly growing but struggling with an outdated website and inconsistent user experience. Their bounce rate was high, and conversion metrics were low. They needed a complete visual and structural refresh to reflect their product’s value."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Our solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We began with a UX audit and strategy session to align business goals with user needs. Then we crafted a scalable design system, redesigned their web presence for clarity and trust, and developed it on Webflow CMS for easy ongoing management."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/images/cms/project_details_image.webp",
+          "alternativeText": ""
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key highlights"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "30% increase in conversions within the first month"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fully responsive Webflow site optimized for SEO"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clean, intuitive dashboard interface for demo walkthrough"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bold visuals aligned with brand identity"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Design process"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Discovery: Stakeholder interviews & competitive analysis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Wireframing: Low-fidelity layout prototypes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Design: UI with scalable components & brand elements"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Launch: QA and post-launch support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"Veko helped us completely rethink how we present our product. The process was smooth, collaborative, and the end result is stunning.\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Daxory",
+    "slug": "daxory",
+    "order": 8,
+    "image": {
+      "url": "/images/cms/project_image_eight.webp",
+      "alternativeText": "Daxory"
+    },
+    "category": "Logo & Branding",
+    "timeline": "6 weeks",
+    "scope": "QA & Testing",
+    "details": [
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "The challenge"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "Daxory was rapidly growing but struggling with an outdated website and inconsistent user experience. Their bounce rate was high, and conversion metrics were low. They needed a complete visual and structural refresh to reflect their product’s value."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Our solution"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "We began with a UX audit and strategy session to align business goals with user needs. Then we crafted a scalable design system, redesigned their web presence for clarity and trust, and developed it on Webflow CMS for easy ongoing management."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "image": {
+          "url": "/images/cms/project_details_image.webp",
+          "alternativeText": ""
+        },
+        "children": [
+          {
+            "type": "text",
+            "text": ""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Key highlights"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "30% increase in conversions within the first month"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Fully responsive Webflow site optimized for SEO"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Clean, intuitive dashboard interface for demo walkthrough"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Bold visuals aligned with brand identity"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 5,
+        "children": [
+          {
+            "type": "text",
+            "text": "Design process"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "format": "unordered",
+        "children": [
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Discovery: Stakeholder interviews & competitive analysis"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Wireframing: Low-fidelity layout prototypes"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Design: UI with scalable components & brand elements"
+              }
+            ]
+          },
+          {
+            "type": "list-item",
+            "children": [
+              {
+                "type": "text",
+                "text": "Launch: QA and post-launch support"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "children": [
+          {
+            "type": "text",
+            "text": "\"Veko helped us completely rethink how we present our product. The process was smooth, collaborative, and the end result is stunning.\""
+          }
+        ]
+      }
+    ]
+  }
+]

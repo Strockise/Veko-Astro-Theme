@@ -1,0 +1,87 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { formEndpoint } from '../config/site';
+---
+
+<SiteLayout
+  title="Contact Us"
+  description="Tell us about your project. Get in touch with Veko to build something extraordinary together."
+  pageId="68a6e4bf647ff0c23b8b8871"
+>
+  <Fragment slot="sidebar">
+    
+    <div class="section-contents-block overflow-visible">
+      <div class="header-contents-wrapper">
+        <div element="base" class="changelog-section-contents-block center">
+          <div class="section-title-block">
+            <h1 class="display-title">Contact us</h1>
+          </div>
+          <div class="header-summary-block">
+            <p class="header-summary">All graphical assets in this template are licensed for personal and commercial use. If you&#x27;d like to use a specific asset, please check the license below.</p>
+          </div>
+        </div>
+        <div element="secondary" class="footer-section-contents-block">
+          <div class="footer-image-block"><img src="/images/message_icon.webp" loading="lazy" alt="message icon" class="footer-image"></div>
+          <div class="section-title-block max-width-315">
+            <h2 class="header-title">Lets talk say hello</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Fragment>
+
+  <section class="contact-section">
+    <div class="contact-contents-wrapper">
+      <div class="contact-image-block"><img src="/images/contact_image.webp" loading="lazy" sizes="(max-width: 1323px) 100vw, 1323px" srcset="/images/contact_image-p-500.webp 500w, /images/contact_image-p-800.webp 800w, /images/contact_image-p-1080.webp 1080w, /images/contact_image.webp 1323w" alt="contact image" class="contact-image" />
+        <div class="image-blurr"></div>
+      </div>
+      <div class="container-small">
+        <div class="contact-form-wrapper">
+          <div class="section-title-block">
+            <h2 stagger="text-blurr" class="section-title">Let’s build something extraordinary</h2>
+          </div>
+          <div animate="move" class="contact-form-block w-form">
+            <form id="email-form" name="email-form" data-name="Email Form" method="post" action={formEndpoint || undefined} data-endpoint={formEndpoint} class="contact-form">
+              <div class="form-single-input-block">
+                <div class="form-input-label-block">
+                  <p class="form-input-label">Full name</p>
+                </div>
+                <div class="form-input-block"><input class="form-input-field w-input" maxlength="256" name="Name" data-name="Name" placeholder="Enter your name" type="text" id="Name" aria-label="Full name" autocomplete="name" required /></div>
+              </div>
+              <div class="form-single-input-block">
+                <div class="form-input-label-block">
+                  <p class="form-input-label">Email</p>
+                </div>
+                <div class="form-input-block"><input class="form-input-field w-input" maxlength="256" name="Email" data-name="Email" placeholder="Enter your email" type="email" id="Email" aria-label="Email" autocomplete="email" required /></div>
+              </div>
+              <div class="form-single-input-block">
+                <div class="form-input-label-block">
+                  <p class="form-input-label">Phone</p>
+                </div>
+                <div class="form-input-block"><input class="form-input-field w-input" maxlength="256" name="Phone" data-name="Phone" placeholder="Enter your phone number" type="tel" id="Phone" aria-label="Phone" autocomplete="tel" required /></div>
+              </div>
+              <div class="form-single-input-block">
+                <div class="form-input-label-block">
+                  <p class="form-input-label">Message</p>
+                </div>
+                <div class="form-input-block"><textarea id="Message" aria-label="Message" name="Message" maxlength="5000" data-name="Message" placeholder="Type your message here" required class="form-input-field is-message w-input"></textarea></div>
+              </div>
+              <div class="form-button-block"><input type="submit" data-wait="Please wait..." class="form-button w-button" value="Submit" /></div>
+            </form>
+            <div class="success-message w-form-done" role="status">
+              <p class="success-message-text">Thank you! Your submission has been received!</p>
+            </div>
+            <div class="error-message w-form-fail" role="alert">
+              <p class="error-text">Oops! Something went wrong while submitting the form.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    import { initContactForm } from '../scripts/contact-form';
+    initContactForm();
+  </script>
+</SiteLayout>

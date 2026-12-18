@@ -1,0 +1,36 @@
+---
+import type { Project } from '../../lib/types';
+
+interface Props {
+  project: Project;
+  /** Show the title row under the image (projects page). */
+  showTitle?: boolean;
+}
+const { project, showTitle = false } = Astro.props;
+const { image } = project;
+---
+
+<div role="listitem" class="project-card-block w-dyn-item">
+  <a href={`/projects/${project.slug}`} class="card w-inline-block" aria-label={showTitle ? undefined : project.name}>
+    <div class="card-image-wrapper">
+      <div class="card-image-block"><img src={image.url} loading="lazy" alt={showTitle ? '' : image.alternativeText ?? ''} class="project-card-image one" /><img src={image.url} loading="lazy" alt="" aria-hidden="true" class="project-card-image two" /></div>
+      <div class="card-buttons-block">
+        <div class="blog-card-button">
+          <p class="blog-card-button-text">View</p>
+        </div>
+      </div>
+    </div>
+    {
+      showTitle && (
+        <div class="card-contents-block">
+          <div class="card-title-block">
+            <p class="card-title body-text-large">{project.name}</p>
+          </div>
+          <div class="card-button-wrapper">
+            <div class="card-button-block"><img src="/images/right_arrow.svg" loading="lazy" alt="" class="card-arrow" /><img src="/images/right_arrow.svg" loading="lazy" alt="" class="card-arrow" /></div>
+          </div>
+        </div>
+      )
+    }
+  </a>
+</div>

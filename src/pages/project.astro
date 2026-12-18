@@ -1,0 +1,54 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import ProjectList from '../components/cms/ProjectList.astro';
+import { getProjects } from '../lib/content';
+
+const projects = await getProjects();
+---
+
+<SiteLayout
+  title="Our Projects"
+  description="Selected work from Veko: UI/UX design, web development, motion design and branding projects."
+  pageId="68a6e4ae6223ce206809c4d8"
+>
+  <Fragment slot="sidebar">
+    
+    <div class="section-contents-block center">
+      <div class="header-contents-wrapper">
+        <div element="base" data-w-id="7e99c717-2ae4-df13-8a1d-56c26cd67db7" class="project-section-contents-block">
+          <div class="section-title-block max-width-315">
+            <div class="header-title">Our project</div>
+          </div>
+          <div class="project-animate-block">
+            <div class="project-animate-element-block"><img src="/images/project_element_top.svg" loading="lazy" alt="project header element" class="project-animate-element-shape"></div>
+            <div class="project-animate-element-wrapper">
+              <div class="project-animate-element-block">
+                <div style="-webkit-transform:translate3d(0, -350%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, -350%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, -350%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, -350%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="project-animate-element"></div>
+              </div>
+            </div>
+            <div class="project-animate-element-block"><img src="/images/project_element_bottom.svg" loading="lazy" alt="project header element" class="project-animate-element-shape"></div>
+          </div>
+        </div>
+        <div element="secondary" class="footer-section-contents-block">
+          <div class="footer-image-block"><img src="/images/message_icon.webp" loading="lazy" alt="message icon" class="footer-image"></div>
+          <div class="section-title-block max-width-315">
+            <div class="header-title">Lets talk say hello</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Fragment>
+
+  <section class="projects-section">
+    <div class="container-small">
+      <div class="projects-contents-wrapper">
+        <div class="section-heading-block center">
+          <div class="display-title-block is-project">
+            <h1 stagger="text-blurr" class="display-title">Our work speaks louder than words</h1>
+          </div>
+        </div>
+        <ProjectList projects={projects} animate="move-load" wrapperClass="is-on-page blurr-transition" showTitles />
+      </div>
+    </div>
+  </section>
+</SiteLayout>

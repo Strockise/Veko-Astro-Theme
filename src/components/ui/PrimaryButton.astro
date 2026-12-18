@@ -1,0 +1,26 @@
+---
+// The arrow "Get in touch" button used in the sidebar of every page.
+import ArrowIcon from './ArrowIcon.astro';
+import { linkState } from '../../lib/current';
+
+interface Props {
+  href?: string;
+  label?: string;
+}
+const { href = '/contact', label = 'Get in touch' } = Astro.props;
+---
+
+<a {...linkState(href, Astro.url.pathname, 'primary-button w-inline-block')}>
+  <div class="button-contents-wrapper">
+    <div class="button-text-block">
+      <p class="button-text">{label}</p>
+    </div>
+    <div class="button-arrow-wrapper">
+      <div class="button-arrow-block">
+        <div class="button-arrow w-embed"><ArrowIcon /></div>
+        <div class="button-arrow w-embed"><ArrowIcon /></div>
+      </div>
+    </div>
+  </div>
+  <div class="button-bg"></div>
+</a>

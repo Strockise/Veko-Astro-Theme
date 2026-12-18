@@ -1,0 +1,33 @@
+---
+// A CMS-driven list of project cards (collection list wrapper + empty state).
+import type { Project } from '../../lib/types';
+import ProjectCard from './ProjectCard.astro';
+
+interface Props {
+  projects: Project[];
+  /** Extra classes on the list wrapper, e.g. "is-on-page blurr-transition". */
+  wrapperClass?: string;
+  /** Extra classes on the cards wrapper, e.g. "column-one". */
+  listClass?: string;
+  showTitles?: boolean;
+  /** Interaction hook from the original design (e.g. "move-load"). */
+  animate?: string;
+}
+const { projects, wrapperClass, listClass, showTitles = false, animate } = Astro.props;
+---
+
+<div animate={animate} class:list={['project-collection-list-wrapper', wrapperClass, 'w-dyn-list']}>
+  {
+    projects.length > 0 ? (
+      <div role="list" class:list={['project-cards-wrapper', listClass, 'w-dyn-items']}>
+        {projects.map((project) => (
+          <ProjectCard project={project} showTitle={showTitles} />
+        ))}
+      </div>
+    ) : (
+      <div class="w-dyn-empty">
+        <div>No items found.</div>
+      </div>
+    )
+  }
+</div>

@@ -1,0 +1,73 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import RichText from '../../components/cms/RichText.astro';
+import { getProjects } from '../../lib/content';
+import type { Project } from '../../lib/types';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+---
+
+<SiteLayout
+  title={project.name}
+  description={`${project.name}: a ${project.category} project by Veko. Timeline: ${project.timeline}. Scope: ${project.scope}.`}
+  image={project.image.url}
+  pageId="68a2b63a4600f79c76fdc838"
+  type="article"
+>
+  <Fragment slot="sidebar">
+    <div class="section-contents-block blurr-transition">
+      <div class="project-details-section-contents-block">
+        <div class="section-title-block">
+          <h1 class="section-title">{project.name}</h1>
+        </div>
+        <div class="project-info-block">
+          <div class="project-single-info-block">
+            <div class="project-info-label-block">
+              <p class="project-info-label-text">Industry:</p>
+            </div>
+            <div class="project-info-text-block">
+              <p class="project-info-text">{project.category}</p>
+            </div>
+          </div>
+          <div class="project-single-info-block">
+            <div class="project-info-label-block">
+              <p class="project-info-label-text">Timeline:</p>
+            </div>
+            <div class="project-info-text-block">
+              <p class="project-info-text">{project.timeline}</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-scope-block">
+          <div class="project-info-label-block">
+            <p class="project-info-label-text">Project Scope:</p>
+          </div>
+          <div class="project-scope-tag-block">
+            <div class="project-scope-tag">
+              <p class="project-info-text">{project.scope}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Fragment>
+
+  <section class="project-details-section">
+    <div class="project-details-image-block">
+      <div animate="blurr" class="image-blurr"></div><img src={project.image.url} loading="lazy" animate="image" alt={project.image.alternativeText ?? project.name} class="project-details-image" />
+    </div>
+    <div class="container-small">
+      <div animate="move-load" class="project-details-wrapper">
+        <RichText blocks={project.details} class="project-details" />
+      </div>
+    </div>
+  </section>
+</SiteLayout>

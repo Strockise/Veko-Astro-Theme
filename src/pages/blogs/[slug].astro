@@ -1,0 +1,68 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import RichText from '../../components/cms/RichText.astro';
+import { formatDate, getBlogs } from '../../lib/content';
+import type { Blog } from '../../lib/types';
+
+export async function getStaticPaths() {
+  const blogs = await getBlogs();
+  return blogs.map((blog) => ({ params: { slug: blog.slug }, props: { blog } }));
+}
+
+interface Props {
+  blog: Blog;
+}
+const { blog } = Astro.props;
+
+const info = [
+  { label: 'Author', value: blog.author },
+  { label: 'Published:', value: formatDate(blog.publishedDate) },
+  { label: 'Category:', value: blog.category },
+  { label: 'Reading Time:', value: blog.readTime },
+];
+
+// Description: the first real paragraph of the post (spacer paragraphs skipped).
+const paragraphText = blog.details
+  .filter((b) => b.type === 'paragraph')
+  .map((b) => b.children.map((c) => (c.type === 'text' ? c.text : '')).join('').trim())
+  .find((t) => t.replace(/\u200d/g, '').length > 1);
+const excerpt = paragraphText ? paragraphText.slice(0, 155) : `${blog.name} by ${blog.author}.`;
+---
+
+<SiteLayout title={blog.name} description={excerpt} image={blog.image.url} pageId="68a7cb6cf93cdc9257869e6a" type="article">
+  <Fragment slot="sidebar">
+    <div class="section-contents-block blurr-transition">
+      <div class="blog-details-section-contents-block center">
+        <div class="blog-info-wrapper">
+          {
+            info.map((row, i) => (
+              <div class="blog-single-info-block">
+                <div class="blog-info-label-block">
+                  <p class="blog-info-text">{row.label}</p>
+                </div>
+                <div class="blog-info-text-block">
+                  <p class="blog-info-title body-text-large">{row.value}</p>
+                </div>
+                {i < info.length - 1 && <div class="blog-liner" />}
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </Fragment>
+
+  <section class="blog-details-section">
+    <div class="container-small">
+      <div class="display-title-block">
+        <h1 stagger="text-blurr" class="display-title one">{blog.name}</h1>
+      </div>
+      <div animate="image-wraper" class="blog-details-image-block"><img src={blog.image.url} loading="lazy" animate="image" alt={blog.image.alternativeText ?? 'Blog Details Image'} class="blog-details-image" />
+        <div animate="blurr" class="image-blurr"></div>
+      </div>
+      <div animate="move-load" class="blog-details-wrapper">
+        <RichText blocks={blog.details} class="blog-details" />
+      </div>
+    </div>
+  </section>
+</SiteLayout>

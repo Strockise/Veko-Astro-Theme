@@ -1,0 +1,31 @@
+---
+// Inline nodes of a Strapi Blocks field (text with marks, and links).
+import type { InlineNode, TextNode } from '../../lib/types';
+
+interface Props {
+  nodes: InlineNode[];
+}
+const { nodes } = Astro.props;
+
+const isExternal = (url: string) => /^https?:\/\//.test(url);
+---
+
+{
+  nodes.map((node) => {
+    if (node.type === 'link') {
+      return (
+        <a href={node.url} {...(isExternal(node.url) ? { target: '_blank', rel: 'noopener' } : {})}>
+          <Astro.self nodes={node.children} />
+        </a>
+      );
+    }
+    const t = node as TextNode;
+    let out: any = t.text;
+    if (t.code) out = <code>{out}</code>;
+    if (t.strikethrough) out = <s>{out}</s>;
+    if (t.underline) out = <u>{out}</u>;
+    if (t.italic) out = <em>{out}</em>;
+    if (t.bold) out = <strong>{out}</strong>;
+    return out;
+  })
+}

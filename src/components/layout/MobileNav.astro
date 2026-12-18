@@ -1,0 +1,35 @@
+---
+import { navLinks } from '../../config/site';
+import { linkState } from '../../lib/current';
+
+const path = Astro.url.pathname;
+---
+
+<nav class="nav is-mobile blurr-transition">
+  <div class="nav-header-block">
+    <a {...linkState('/', path, 'brand-block w-inline-block')}><img loading="lazy" src="/images/brand_logo_black.svg" alt="Veko home" class="brand-logo" /></a>
+    <div class="nav-humber-block">
+      <div class="humber-contents-wrapper">
+        <div class="nav-menu-liner one"></div>
+        <div class="nav-menu-liner two"></div>
+      </div>
+    </div>
+    <div class="inner-menu">
+      <div class="nav-menu-wrapper">
+        <div class="nav-menu-contents-wrapper">
+          <div class="nav-menu-block">
+            {
+              navLinks.map((link) => (
+                <div class="overflow-none">
+                  <a {...linkState(link.href, path, 'nav-link-block w-inline-block')}>
+                    <p class="nav-link-text">{link.label}</p>
+                  </a>
+                </div>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>

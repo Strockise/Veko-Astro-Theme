@@ -1,0 +1,51 @@
+---
+// Two-panel page shell: sticky sidebar (nav + page header + CTA) on the left,
+// scrolling sections + footer on the right. Pages fill:
+//   slot="sidebar"  -> the page header inside the sidebar
+//   default slot    -> the page sections (rendered inside .sections-block)
+import BaseLayout from './BaseLayout.astro';
+import DesktopNav from '../components/layout/DesktopNav.astro';
+import MobileNav from '../components/layout/MobileNav.astro';
+import Footer from '../components/layout/Footer.astro';
+import PrimaryButton from '../components/ui/PrimaryButton.astro';
+
+type Props = Parameters<typeof BaseLayout>[0] & {
+  /** Extra class on the sidebar CTA block (the home page fades it in). */
+  ctaClass?: string;
+  /** Extra class on the .sections-block wrapper, or `false` to render the
+      sections directly inside .sections-wrapper (home page). */
+  blockClass?: string | false;
+};
+
+const { ctaClass, blockClass = '', ...base } = Astro.props;
+---
+
+<BaseLayout {...base}>
+  <div class="page-wrapper">
+    <div class="section-wrapper">
+      <div class="section-contents-wrapper">
+        <slot name="sidebar-start" />
+        <DesktopNav />
+        <slot name="sidebar" />
+        <div class:list={['section-button-block', ctaClass]}>
+          <PrimaryButton />
+        </div>
+      </div>
+    </div>
+    <div class="sections-wrapper">
+      <MobileNav />
+      {
+        blockClass === false ? (
+          <slot />
+        ) : (
+          <main class:list={['sections-block', blockClass]}>
+            <slot />
+          </main>
+        )
+      }
+      <slot name="after" />
+      <Footer />
+    </div>
+  </div>
+  <slot name="scripts" slot="scripts" />
+</BaseLayout>
