@@ -18,7 +18,7 @@ export const services: Service[] = [
   {
     title: 'Web Development',
     summary: 'Fast, scalable, and modern websites built for performance.',
-    features: ['CMS & Webflow Experts', 'Performance Optimized', 'Secure & Scalable'],
+    features: ['CMS & Astro Experts', 'Performance Optimized', 'Secure & Scalable'],
     projectCategory: 'Web Development',
   },
   {
